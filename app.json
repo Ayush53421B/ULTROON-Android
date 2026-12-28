@@ -1,0 +1,14 @@
+{
+  "name": "ULTROON",
+  "displayName": "ULTROON AI",
+  "expo": {
+    "name": "ULTROON",
+    "slug": "ultroon-android",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "android": {
+      "package": "com.ayush.ultroon"
+    }
+  }
+}
